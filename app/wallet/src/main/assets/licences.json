@@ -1,0 +1,240 @@
+[
+  {
+    "title": "Opacra mobile code: BSD 3-Clause",
+    "asset": "licences/000.txt",
+    "source": "LICENSE",
+    "sha256": "b57f081c7db294e8148fa85d8db3368d96fea8309f4a1ea6f0a637dd5c2ae2b0",
+    "bytes": 1658
+  },
+  {
+    "title": "Core notice: LICENSE",
+    "asset": "licences/001.txt",
+    "source": "licences/core/LICENSE.txt",
+    "sha256": "f43baeae35f25243d4d1eceb042a3e10b65e53d184a990f90c2924a1f8328fa5",
+    "bytes": 2769
+  },
+  {
+    "title": "Core notice: contrib_epee_LICENSE.txt",
+    "asset": "licences/002.txt",
+    "source": "licences/core/contrib_epee_LICENSE.txt.txt",
+    "sha256": "2a81658817c1928a0e1cbfdf0c44ffcb007482f65b605c4dc3b595ef377cffc6",
+    "bytes": 1541
+  },
+  {
+    "title": "Core notice: external_db_drivers_liblmdb_LICENSE",
+    "asset": "licences/003.txt",
+    "source": "licences/core/external_db_drivers_liblmdb_LICENSE.txt",
+    "sha256": "310fe25c858a9515fc8c8d7d1f24a67c9496f84a91e0a0e41ea9975b1371e569",
+    "bytes": 2214
+  },
+  {
+    "title": "Core notice: external_easylogging++_easylogging++.h",
+    "asset": "licences/004.txt",
+    "source": "licences/core/external_easylogging++_easylogging++.h.txt",
+    "sha256": "d552fd5de520a64ee35edba9dc4fd160900004dab7990f05c09ab8fc6ac81054",
+    "bytes": 1911
+  },
+  {
+    "title": "Core notice: external_randomx_LICENSE",
+    "asset": "licences/005.txt",
+    "source": "licences/core/external_randomx_LICENSE.txt",
+    "sha256": "7d85758a95990168395d0940b2a103b6be0c2eba3995f00cbb59d23a86c2214e",
+    "bytes": 1561
+  },
+  {
+    "title": "Core notice: external_rapidjson_license.txt",
+    "asset": "licences/006.txt",
+    "source": "licences/core/external_rapidjson_license.txt.txt",
+    "sha256": "a140e5d46fe734a1c78f1a3c3ef207871dd75648be71fdda8e309b23ab8b1f32",
+    "bytes": 5152
+  },
+  {
+    "title": "Core notice: src_crypto_aesb.c",
+    "asset": "licences/007.txt",
+    "source": "licences/core/src_crypto_aesb.c.txt",
+    "sha256": "5693a4ba4811ca1863a6697fa2a078e7c7d159fe550327471793943b365b6307",
+    "bytes": 3058
+  },
+  {
+    "title": "Core notice: src_crypto_chacha.c",
+    "asset": "licences/008.txt",
+    "source": "licences/core/src_crypto_chacha.c.txt",
+    "sha256": "ea20fe628a41b3e0d4b876d580b4dc6b7e5abd75a749cd3ba9641e566142daa5",
+    "bytes": 2023
+  },
+  {
+    "title": "Core notice: src_crypto_groestl.c",
+    "asset": "licences/009.txt",
+    "source": "licences/core/src_crypto_groestl.c.txt",
+    "sha256": "a2927d8a465320f28236b6ade85b6fa5a2ab54b546e560f76ba08c7f0c1506ba",
+    "bytes": 2394
+  },
+  {
+    "title": "Core notice: src_crypto_jh.c",
+    "asset": "licences/010.txt",
+    "source": "licences/core/src_crypto_jh.c.txt",
+    "sha256": "6ccf725ac7f6ffff723fe9024f09f7192ae6ef385243ac813fdab8733c7b98a5",
+    "bytes": 8653
+  },
+  {
+    "title": "Core notice: src_crypto_keccak.c",
+    "asset": "licences/011.txt",
+    "source": "licences/core/src_crypto_keccak.c.txt",
+    "sha256": "5773ce4c0ddc4eea31590db1fa5b42558c769bf4bec9ae4dcfaf3a84c11b57ce",
+    "bytes": 2157
+  },
+  {
+    "title": "Core notice: src_crypto_oaes_lib.c",
+    "asset": "licences/012.txt",
+    "source": "licences/core/src_crypto_oaes_lib.c.txt",
+    "sha256": "5849aa59512d6096a247b078a0efd23a55b6a5d7e55c1ff8f1e20c6afb6b051c",
+    "bytes": 2617
+  },
+  {
+    "title": "Core notice: src_crypto_skein.c",
+    "asset": "licences/013.txt",
+    "source": "licences/core/src_crypto_skein.c.txt",
+    "sha256": "3c08d057d47236fd3deccf2dc23a7b4b4fcb1b886098c6f53eaadbd62fa7b8c6",
+    "bytes": 2966
+  },
+  {
+    "title": "Native dependency: boost/LICENSE_1_0.txt",
+    "asset": "licences/014.txt",
+    "source": "licences/native/boost/LICENSE_1_0.txt",
+    "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+    "bytes": 1338
+  },
+  {
+    "title": "Native dependency: expat/AUTHORS",
+    "asset": "licences/015.txt",
+    "source": "licences/native/expat/AUTHORS",
+    "sha256": "59f14371c6b75912cfebb46e6247ee5146766e803a0365b124e5d3011e7d0877",
+    "bytes": 142
+  },
+  {
+    "title": "Native dependency: expat/COPYING",
+    "asset": "licences/016.txt",
+    "source": "expat 2.8.5 (git tag R_2_8_5): expat/COPYING",
+    "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87",
+    "bytes": 1144
+  },
+  {
+    "title": "Native dependency: openssl/AUTHORS.md",
+    "asset": "licences/017.txt",
+    "source": "openssl 3.5.10 (git tag openssl-3.5.10): AUTHORS.md",
+    "sha256": "b9f638dfc06b59c2d3b808186c3b30f713805a5db390f5b77b1703ac58acb83e",
+    "bytes": 1022
+  },
+  {
+    "title": "Native dependency: openssl/LICENSE.txt",
+    "asset": "licences/018.txt",
+    "source": "licences/native/openssl/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "bytes": 10175
+  },
+  {
+    "title": "Native dependency: sodium/AUTHORS",
+    "asset": "licences/019.txt",
+    "source": "libsodium-1.0.22.tar.gz (minisign-verified): AUTHORS",
+    "sha256": "ecd364ba590239cbd29d051e73a0a8b4bbd719137a0a64a41409e21f3e7a3035",
+    "bytes": 4844
+  },
+  {
+    "title": "Native dependency: sodium/LICENSE",
+    "asset": "licences/020.txt",
+    "source": "libsodium-1.0.22.tar.gz (minisign-verified): LICENSE",
+    "sha256": "508a76d186356c0dd807a670ef510964f8724557024796a2c426c6c0e19ab683",
+    "bytes": 823
+  },
+  {
+    "title": "Native dependency: unbound/LICENSE",
+    "asset": "licences/021.txt",
+    "source": "licences/native/unbound/LICENSE",
+    "sha256": "8eb9a16cbfb8703090bbfa3a2028fd46bb351509a2f90dc1001e51fbe6fd45db",
+    "bytes": 1498
+  },
+  {
+    "title": "Native dependency: unbound/doc_LICENSE",
+    "asset": "licences/022.txt",
+    "source": "licences/native/unbound/doc_LICENSE",
+    "sha256": "8eb9a16cbfb8703090bbfa3a2028fd46bb351509a2f90dc1001e51fbe6fd45db",
+    "bytes": 1498
+  },
+  {
+    "title": "Native dependency: unbound/pythonmod_LICENSE",
+    "asset": "licences/023.txt",
+    "source": "licences/native/unbound/pythonmod_LICENSE",
+    "sha256": "2ac9e5f01e1b7e5d18df69a410d343eaa7c9c76e64b85b3373b9f3a5487a1a3b",
+    "bytes": 1611
+  },
+  {
+    "title": "Native dependency: zeromq/AUTHORS",
+    "asset": "licences/024.txt",
+    "source": "licences/native/zeromq/AUTHORS",
+    "sha256": "98394f054c7dd7437e4e37fc15f1ae0d2fde20ee7e922d203bafc498f3074f9c",
+    "bytes": 2355
+  },
+  {
+    "title": "Native dependency: zeromq/COPYING",
+    "asset": "licences/025.txt",
+    "source": "licences/native/zeromq/COPYING",
+    "sha256": "4fd86507c9b486764343065a9e035222869a27b5789efeb4fd93edc85412d7a3",
+    "bytes": 35149
+  },
+  {
+    "title": "Native dependency: zeromq/COPYING.LESSER",
+    "asset": "licences/026.txt",
+    "source": "licences/native/zeromq/COPYING.LESSER",
+    "sha256": "83f32abe61ee58ffb1b007412c08415168c052501dbf56d7a47aaaac52b03ef6",
+    "bytes": 8504
+  },
+  {
+    "title": "Native dependency: zeromq/ctx-header.txt",
+    "asset": "licences/027.txt",
+    "source": "licences/native/zeromq/ctx-header.txt",
+    "sha256": "72f51e1431e04cbbb115a55deae25c215734d07875f55e7f8f683c17dc0301ac",
+    "bytes": 1862
+  },
+  {
+    "title": "NDK runtime/component notices: android-ndk-r27_NOTICE.txt",
+    "asset": "licences/028.txt",
+    "source": "licences/tools/android-ndk-r27_NOTICE.txt",
+    "sha256": "4d5224d1c0b54ffa88b0dc0088191638fdbb7227835095dfb98f7f66b416a323",
+    "bytes": 522923
+  },
+  {
+    "title": "NDK runtime/component notices: android-ndk-r27_NOTICE.toolchain.txt",
+    "asset": "licences/029.txt",
+    "source": "licences/tools/android-ndk-r27_NOTICE.toolchain.txt",
+    "sha256": "cbe3237be53c0a819f8df6aac5358fdee848eee3b6571b4e2ca20767ebd7465e",
+    "bytes": 806124
+  },
+  {
+    "title": "NDK runtime/component notices: android-ndk-r27_toolchains_llvm_prebuilt_linux-x86_64_NOTICE.txt",
+    "asset": "licences/030.txt",
+    "source": "licences/tools/android-ndk-r27_toolchains_llvm_prebuilt_linux-x86_64_NOTICE.txt",
+    "sha256": "f96f763beb66a7ba7a667647fc64c0226ace875e590c831fdd9579ec1c1d91e1",
+    "bytes": 130424
+  },
+  {
+    "title": "kotlin-stdlib 2.2.21: publisher POM licence declaration",
+    "asset": "licences/031.txt",
+    "source": "maven/org/jetbrains/kotlin/kotlin-stdlib/2.2.21/kotlin-stdlib-2.2.21.pom",
+    "sha256": "cf31f923196c63aedecd0a57c24269bd3702a4e47c0bf0bd64b5ada5de522272",
+    "bytes": 2301
+  },
+  {
+    "title": "annotations 13.0: publisher POM licence declaration",
+    "asset": "licences/032.txt",
+    "source": "maven/org/jetbrains/annotations/13.0/annotations-13.0.pom",
+    "sha256": "965aeb2bedff369819bdde1bf7a0b3b89b8247dd69c88b86375d76163bb8c397",
+    "bytes": 4930
+  },
+  {
+    "title": "core 3.5.3: publisher POM licence declaration",
+    "asset": "licences/033.txt",
+    "source": "maven/com/google/zxing/core/3.5.3/core-3.5.3.pom",
+    "sha256": "d8a12e8bf69054e2add23d7953414eaefddacec930140a8d144d1fac9e62b7df",
+    "bytes": 2806
+  }
+]

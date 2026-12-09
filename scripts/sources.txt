@@ -1,0 +1,9 @@
+# Pinned third-party sources for the native libraries. Format:
+#   archive <file> <sha256> <url>
+#   git <folder> <commit> <tag> <url>
+archive boost_1_69_0.tar.gz 9a2c2819310839ea373f42d69e733c339b4e9a19deab6bfec448281554aa4dbb https://archives.boost.io/release/1.69.0/source/boost_1_69_0.tar.gz
+archive zeromq-4.3.4.tar.gz c593001a89f5a85dd2ddf564805deb860e02471171b3f204944857336295c3e5 https://github.com/zeromq/libzmq/releases/download/v4.3.4/zeromq-4.3.4.tar.gz
+archive openssl-3.5.10.tar.gz 809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03 https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz
+archive libsodium-1.0.22.tar.gz adbdd8f16149e81ac6078a03aca6fc03b592b89ef7b5ed83841c086191be3349 https://download.libsodium.org/libsodium/releases/libsodium-1.0.22.tar.gz
+git expat 4b3f0b06f39fb5529cead381694f8929901bc273 R_2_8_5 https://github.com/libexpat/libexpat.git
+git unbound f0cd7067d950921427c91ade4ecf060e944f88eb release-1.26.2 https://github.com/NLnetLabs/unbound.git

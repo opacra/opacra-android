@@ -1,0 +1,22 @@
+Opacra Wallet
+
+New mobile code: BSD 3-Clause. All licence pages are bundled and work offline.
+The list preserves local licence and attribution texts verbatim. NDK notices cover
+multiple toolchain components; their inclusion does not claim every component is linked.
+
+OPEN: the supplied Easylogging++ header declares MIT and retains its copyright
+notice, but its referenced full upstream LICENSE was not supplied. No substitute
+upstream licence is invented here.
+
+OPEN: original grants for the imported groestl.c, jh.c and keccak.c implementations
+are not established by the supplied implementation headers. The adjacent groestl.h
+has a BSD notice, but that does not establish the original implementation's grant.
+The general repository licence and available provenance headers are included.
+
+GNU libiconv/libcharset are excluded from this Android build. Android API 28 libc
+supplies iconv. Optional supercop assembly, hardware wallets and QR C++ code are not linked.
+
+The Kotlin, annotations and ZXing publisher POMs declare Apache 2.0. Available
+JAR notices are included, along with the full locally supplied Apache 2.0 text
+among the OpenSSL/component notices. Missing upstream evidence remains a review
+item before any distribution. This bundle does not claim legal clearance.

@@ -1,0 +1,37 @@
+// SPDX-License-Identifier: BSD-3-Clause
+buildscript {
+    repositories {
+        // OPACRA_MAVEN_REPO: optional local mirror for offline builds. Otherwise the public repositories.
+        // Every artifact is checked against gradle/verification-metadata.xml either way.
+        if (System.getenv('OPACRA_MAVEN_REPO')) {
+            maven { url = uri(System.getenv('OPACRA_MAVEN_REPO')) }
+        } else {
+            google()
+            mavenCentral()
+        }
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.10.1'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.2.21'
+    }
+}
+
+// Opt out before applying either Android or Kotlin plugins to any project.
+com.android.tools.analytics.AnalyticsSettings.disable()
+com.android.tools.analytics.UsageTracker.disable()
+assert !com.android.tools.analytics.AnalyticsSettings.getOptedIn()
+assert providers.gradleProperty('kotlin.internal.collectFUSMetrics').get() == 'false'
+assert !providers.gradleProperty('kotlin.build.report.output').isPresent()
+
+allprojects {
+    repositories {
+        // OPACRA_MAVEN_REPO: optional local mirror for offline builds. Otherwise the public repositories.
+        // Every artifact is checked against gradle/verification-metadata.xml either way.
+        if (System.getenv('OPACRA_MAVEN_REPO')) {
+            maven { url = uri(System.getenv('OPACRA_MAVEN_REPO')) }
+        } else {
+            google()
+            mavenCentral()
+        }
+    }
+}

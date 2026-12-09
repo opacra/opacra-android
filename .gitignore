@@ -1,0 +1,5 @@
+app/.gradle/
+app/wallet/build/
+app/wallet/src/*/jniLibs/
+app/local.properties
+*.apk

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: BSD-3-Clause -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <service android:name=".CrashProbeService" android:process=":crashprobe" android:exported="false" />
+        <activity android:name=".CaptureControlActivity" android:exported="false" android:taskAffinity="org.opacra.wallet.capturecontrol" android:excludeFromRecents="false" />
+    </application>
+</manifest>
